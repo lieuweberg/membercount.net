@@ -1,0 +1,140 @@
+:root {
+    --vp-c-brand-1: #76C2AF;
+    --vp-c-brand-2: #91dac9;
+    --vp-c-brand-3: #76C2AF;
+
+    --wave-2: #3fac93;
+    --wave-3: #2d9779;
+    --wave-4: #018969;
+}
+
+img.dark {
+    display: none;
+}
+
+.dark {
+    --vp-c-bg: #0b0b0c;
+    --vp-c-bg-alt: #040405;
+
+    --vp-c-brand-2: #76C2AF;
+    --vp-c-brand-3: #5fa392;
+
+    --wave-2: #297e6b;
+    --wave-3: #155745;
+    --wave-4: #03382c;
+
+    .VPHero .VPImage {
+        filter: drop-shadow(rgba(0, 0, 0, .5) 15px 15px 2px);
+    }
+
+    img.dark {
+        display: inherit;
+    }
+
+    img.light {
+        display: none;
+    }
+}
+
+.VPHero .VPImage {
+    border-radius: 8px;
+    max-width: fit-content !important;
+    margin: 1.25rem;
+    user-select: none;
+
+    filter: drop-shadow(rgba(0, 0, 0, .08) 15px 15px 1px);
+}
+
+.custom-container {
+    padding: 6.5rem 1.5rem 0;
+
+    .wrapper {
+        display: flex;
+        margin: 0 auto;
+        max-width: 72rem;
+        gap: 3rem;
+        flex-direction: column-reverse;
+        align-items: center;
+
+    }
+
+    >:not(:last-child) {
+        margin-bottom: 6.5rem;
+    }
+
+    .feature {
+        display: block;
+        /* border: 1px solid var(--vp-c-bg-soft); */
+        border-radius: 0.75rem;
+        /* background-color: var(--vp-c-bg-soft); */
+        transition: border-color 0.25s, background-color 0.25s;
+
+        flex: 1;
+        padding: 0;
+    }
+
+    article {
+        height: 100%;
+    }
+
+    h1,
+    h2 {
+        line-height: 1.25;
+        font-size: 2rem;
+        font-weight: 700;
+    }
+
+    p {
+        padding-top: 0.5rem;
+    }
+
+    .buttons {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.75rem;
+        margin-top: 2.375rem;
+    }
+
+    img {
+        border: 1px solid var(--vp-c-bg-soft);
+        border-radius: 0.75rem;
+    }
+}
+
+@media (min-width: 40rem) {
+    .custom-container {
+        padding: 6.5rem 3rem 0;
+
+        h1 {
+            line-height: 1.1666667;
+            font-size: 3rem;
+        }
+
+        h2 {
+            font-size: 2.5rem;
+        }
+    }
+}
+
+@media (min-width: 60rem) {
+    .custom-container {
+        padding: 6.5rem 4rem 0;
+
+        h1 {
+            line-height: 1.1428571;
+            font-size: 3.5rem;
+        }
+
+        .wrapper {
+            flex-direction: row;
+        }
+    }
+}
+
+@media (prefers-contrast: more) {
+    :root.name {
+        --vp-c-brand-1: #00674d;
+        --vp-c-brand-2: #2f675a;
+        --vp-c-brand-3: #00674d;
+    }
+}
