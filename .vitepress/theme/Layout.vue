@@ -39,7 +39,7 @@ const { Layout } = DefaultTheme;
                             Most counters are updated instantly when an event happens, like a new member joining your server.</p>
                         <p>The counters come with a range of options that make them highly customizable and allow you to show useful information.</p>
                         <p style="color: var(--vp-c-text-2); margin-bottom: 1.25rem">Take a look at some highlights here:</p>
-                        <VPButton href="https://discord.gg/dWMgWWw">Explore All Counters</VPButton>
+                        <VPButton href="/docs/counters/#counter-list">Explore All Counters</VPButton>
                     </article>
                 </div>
 
