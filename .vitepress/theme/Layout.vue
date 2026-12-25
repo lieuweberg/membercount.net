@@ -79,7 +79,7 @@ const { Layout } = DefaultTheme;
 
                         <div class="buttons">
                             <VPButton href="/docs/getting-started">Get Started</VPButton>
-                            <VPButton href="https://discord.com/oauth2/authorize?client_id=432533456807919639&scope=bot&permissions=2150943768" theme="alt">Add to Discord</VPButton>
+                            <VPButton href="https://membercount.net/invite/home-end" theme="alt">Add to Discord</VPButton>
                             <VPButton href="https://discord.gg/dWMgWWw" theme="alt">Support Server</VPButton>
                         </div>                    </article>
                 </div>

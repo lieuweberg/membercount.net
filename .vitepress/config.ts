@@ -18,7 +18,7 @@ export default defineConfig({
           { text: "Commands", link: "/docs/commands" },
         ]
       },
-      { text: "Add to Discord", link: "https://discord.com/oauth2/authorize?client_id=432533456807919639&scope=bot&permissions=2150943768", noIcon: true },
+      { text: "Add to Discord", link: "https://membercount.net/invite/header", noIcon: true },
       { text: "<span style='color: gold'>Premium</span>", link: "https://www.patreon.com/member_count", noIcon: true },
       { text: "Support Server", link: "https://discord.gg/dWMgWWw", noIcon: true },
     ],

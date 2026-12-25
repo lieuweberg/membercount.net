@@ -15,7 +15,7 @@ This guide will help you get started with Member Count in your server. As of Dec
 
 First, you will need to add Member Count to your Discord server. It does not require Administrator permissions, and instead only asks for the required permissions.
 
-<VPButton href="https://discord.com/oauth2/authorize?client_id=432533456807919639&scope=bot&permissions=2150943768">Add to Discord</VPButton>
+<VPButton href="https://membercount.net/invite/guide-start">Add to Discord</VPButton>
 
 ## Setup
 

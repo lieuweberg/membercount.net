@@ -15,7 +15,7 @@ hero:
           link: /docs/getting-started
         - theme: alt
           text: Add to Discord
-          link: https://discord.com/oauth2/authorize?client_id=432533456807919639&scope=bot&permissions=2150943768
+          link: https://membercount.net/invite/home-hero
 
 features:
     - title: "<span style='color: var(--vp-c-brand)'>NEW</span>: Slash Commands"

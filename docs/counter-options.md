@@ -49,6 +49,6 @@ Click this button to refresh the current edit menu. It will notably refresh the 
 That's the end of the guides. The rest of the documentation has lots more information. For example, check out the [counters](/docs/counters/) page for more about counters and a list of all the available counters.
 
 <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 2.375rem">
-    <VPButton href="https://discord.com/oauth2/authorize?client_id=432533456807919639&scope=bot&permissions=2150943768">Add to Discord</VPButton>
+    <VPButton href="https://membercount.net/invite/guide-end">Add to Discord</VPButton>
     <VPButton href="https://discord.gg/dWMgWWw" theme="alt">Support Server</VPButton>
 </div>
