@@ -2,8 +2,8 @@ import { defineConfig } from 'vitepress'
 
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
-  title: "Member Count",
-  description: "The official website for the Member Count Discord bot.",
+  title: "Member Count: Discord Server Stats",
+  description: "A server stats bot that displays a wide variety of highly configurable statistics in your Discord server. Member Count manages counters, which are locked voice channels that display server statistics, such as members with a role, forum posts, or even statistics from your Minecraft server. One of the biggest server stats bots on Discord.",
   head: [["link", { rel: "icon", href: "/favicon.ico" }]],
   cleanUrls: true,
   themeConfig: {
