@@ -6,7 +6,8 @@ import { VPButton } from "vitepress/theme";
     .VPButton.premium {
         margin-top: 2.375rem;
         background-color: gold !important;
-        text-shadow: black 2px 2px 15px, black -2px -2px 15px, black 0 0 50px;
+        text-shadow: black 1px 1px 20px, black -1px -1px 20px, black 0 0 50px;
+        transition: all 0.25s;
     }
 
     .VPButton.premium:hover {
