@@ -1,9 +1,7 @@
 # Member Status Counter
 
 ::: tip IN SHORT
-This counter counts total online or offline members in your server, or people playing a game.
-
-There is an option to filter by channel type, and an option to only count channels in a specific category.
+This counter counts total online or offline members in your server, or people playing a specific game.
 :::
 
 ::: note :clock3: This counter updates instantly, at most once per 5 minutes.

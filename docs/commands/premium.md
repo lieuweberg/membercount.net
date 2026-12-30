@@ -1,7 +1,7 @@
 # Premium Command
 
 ::: tip IN SHORT
-If you have a Premium subscription, you can use this command to manage activated servers or view your perks. Also contains Premium information for non-subscribers.
+If you have a [Premium](/docs/premium) subscription, you can use this command to manage activated servers or view your perks. Also contains Premium information for non-subscribers.
 :::
 
 ## Description
