@@ -3,13 +3,13 @@ import { VPButton } from "vitepress/theme";
 </script>
 
 <style>
-    .VPButton {
+    .VPButton.premium {
         margin-top: 2.375rem;
         background-color: gold !important;
         text-shadow: black 2px 2px 15px, black -2px -2px 15px, black 0 0 50px;
     }
 
-    .VPButton:hover {
+    .VPButton.premium:hover {
         text-shadow: black 0 0 15px;
     }
 </style>
@@ -22,7 +22,7 @@ With Premium, you help support the bot and get some extra features in return.
 
 #### Member Count has a simple, single €4/mo subscription for use in unlimited servers.
 
-<VPButton href="https://www.patreon.com/cw/member_count/membership">Subscribe on Patreon</VPButton>
+<VPButton class="premium" href="https://www.patreon.com/cw/member_count/membership">Subscribe on Patreon</VPButton>
 
 ## Premium Feature Comparison
 | Feature                                       | Free | Premium (€4/mo) |
