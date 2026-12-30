@@ -23,6 +23,8 @@ Below is a list of all the counters and a short description.
 - [**Threads**](/docs/counters/threads): Total open threads in your server, or in a specific (forum) channel.
 - [**Users**](/docs/counters/users): Human members in your server.
 
+## Counter Info
+
 ### Counter Limit
 You can create 10 counters of any type in your server, and 50 with [Premium](/docs/premium). The 10 counter limit should be sufficient for most users. You can create multiple counters of the same type, so you could even create 6 bot counters should that be something you want.
 

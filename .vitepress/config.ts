@@ -2,11 +2,12 @@ import { defineConfig } from 'vitepress'
 
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
-  title: "Member Count: Discord Server Stats",
+  title: "Member Count: Discord Server Stats Bot",
   description: "A server stats bot that displays a wide variety of highly configurable statistics in your Discord server. Member Count manages counters, which are locked voice channels that display server statistics, such as members with a role, forum posts, or even statistics from your Minecraft server. One of the biggest server stats bots on Discord.",
   head: [["link", { rel: "icon", href: "/favicon.ico" }]],
   cleanUrls: true,
   themeConfig: {
+    siteTitle: "Member Count",
     externalLinkIcon: false,
     logo: "/img/logo256.png",
     nav: [
@@ -19,7 +20,7 @@ export default defineConfig({
         ]
       },
       { text: "Add to Discord", link: "https://membercount.net/invite/header", noIcon: true },
-      { text: "<span style='color: gold'>Premium</span>", link: "https://www.patreon.com/member_count", noIcon: true },
+      { text: "<span style='color: gold'>Premium</span>", link: "/docs/premium", noIcon: true },
       { text: "Support Server", link: "https://discord.gg/dWMgWWw", noIcon: true },
     ],
     socialLinks: [

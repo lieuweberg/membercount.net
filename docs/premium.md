@@ -2,6 +2,18 @@
 import { VPButton } from "vitepress/theme";
 </script>
 
+<style>
+    .VPButton {
+        margin-top: 2.375rem;
+        background-color: gold !important;
+        text-shadow: black 2px 2px 15px, black -2px -2px 15px, black 0 0 50px;
+    }
+
+    .VPButton:hover {
+        text-shadow: black 0 0 15px;
+    }
+</style>
+
 # Member Count Premium
 
 Member Count is a large Discord bot, and that brings along monthly costs for hosting the bot.
@@ -10,15 +22,15 @@ With Premium, you help support the bot and get some extra features in return.
 
 #### Member Count has a simple, single €4/mo subscription for use in unlimited servers.
 
-<VPButton href="https://patreon.com/member_count" style="margin-top: 2.375rem">Subscribe on Patreon</VPButton>
+<VPButton href="https://www.patreon.com/cw/member_count/membership">Subscribe on Patreon</VPButton>
 
 ## Premium Feature Comparison
 | Feature                                       | Free | Premium (€4/mo) |
 |-----------------------------------------------|------|-----------------|
-| Member Status counter (online, offline, game) | ❌   | ✅             |
-| Roles counter *Online status* option          | ❌   | ✅             |
+| **Member Status counter** (online, offline, game) | ❌   | ✅             |
+| **Roles counter** *Online status* option          | ❌   | ✅             |
 | Counter limit per server                      | 10   | 50              |
-| Unlimited Servers                             | ✅   | ✅             |
+| **Unlimited servers**                             | ✅   | ✅             |
 | Renaming counters                             | ✅   | ✅             |
 | Roles counter members-in-a-role               | ✅   | ✅             |
 | Counter limit per type                        | None | None             |

@@ -36,6 +36,10 @@ img.dark {
     }
 }
 
+.VPHome {
+    margin-bottom: 0 !important;
+}
+
 .VPHero .VPImage {
     border-radius: 8px;
     max-width: fit-content !important;
@@ -99,6 +103,26 @@ img.dark {
         border: 1px solid var(--vp-c-bg-soft);
         border-radius: 0.75rem;
     }
+
+    .footer {
+        display: flex;
+        gap: 1rem;
+        flex-direction: column-reverse;
+        align-items: start;
+
+        font-size: 0.9rem;
+        color: var(--vp-c-text-2);
+
+        >div {
+            flex: 1;
+        }
+
+        h3 {
+            font-size: 0.9rem;
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+    }
 }
 
 @media (min-width: 40rem) {
@@ -126,6 +150,10 @@ img.dark {
         }
 
         .wrapper {
+            flex-direction: row;
+        }
+
+        .footer {
             flex-direction: row;
         }
     }

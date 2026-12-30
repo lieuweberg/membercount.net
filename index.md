@@ -18,10 +18,10 @@ hero:
           link: https://membercount.net/invite/home-hero
 
 features:
-    - title: "<span style='color: var(--vp-c-brand)'>NEW</span>: Slash Commands"
-      details: Super easy to use slash commands and interactive menus mean no more fiddling with confusing commands! Just enter text into text fields, press buttons, or use dropdowns, even on mobile.
+    - title: "<span style='color: var(--vp-c-brand)'>NEW</span>: Rework Update!"
+      details: Member Count has been completely rebuilt from the ground up. It is now super stable, fast, and accurate. Easy to use slash commands and interactive menus mean no more confusing commands! Just type into text fields, press buttons, or use dropdowns, even on mobile.
     - title: "<span style='color: var(--vp-c-brand)'>NEW</span>: TONS of Customizable Options"
-      details: Almost every counter has multiple new options, like filtering on channel types or forum post tags, an offline message for your Minecraft counter, or role filtering options. Check them all out here!
+      details: Almost every counter has multiple new options, like filtering on channel types or forum post tags, an offline message for your Minecraft counter, or role filtering options. Also, customize the name or type of the counters freely!
       link: /docs/counters
     - title: "<span style='color: var(--vp-c-brand)'>NEW</span>: Minecraft, Game, and More"
       details: Lots of new counters, and with the customizable options, lots of new possibilities to track helpful statistics for your server.
