@@ -72,7 +72,7 @@ export default defineConfig({
       provider: 'local'
     },
     footer: {
-      copyright: "2018 - 2026 © lieuwe_berg"
+      copyright: "2018 - 2027 © lieuwe_berg"
     }
   }
 })
